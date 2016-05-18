@@ -25,7 +25,7 @@ PUT book/book/1
 ```
 $ bin/beepbeep.sh  -t elasticsearch -d http://localhost:9200 -s .beepbeep/script -f 'script/*.json'
 ```
-- `http://localhost:9200/': URL where is located the Elasticsearch server (or HTTP load balancer)
+- `http://localhost:9200/`: URL where is located the Elasticsearch server (or HTTP load balancer)
 - `.beepbeep/script`: Index name and type name used to store ran script and not execute them twice
 - `script/*.json`: File glob to select which scripts should be ran. File system is scanned. Scripts are ran in lexical order.
 
@@ -44,7 +44,7 @@ pipelineBuilder.scan();
 ```
 
 - `HttpClientProvider`: allows to tune how Apache HTTP Client connects to Elasticsearch 
-- `Url': URL where is located the Elasticsearch server (or HTTP load balancer)
+- `Url`: URL where is located the Elasticsearch server (or HTTP load balancer)
 - `ScriptStore`: Index name and type name used to store ran script and not execute them twice
 - `ResourcesScriptScanner`: File glob to select which scripts should be ran. Classpath is scanned. Scripts are ran in lexical order.
 - `Variable`: will replace the string `${replicas}` by `1` before executing the query.
