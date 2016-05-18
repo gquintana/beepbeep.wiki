@@ -1,6 +1,6 @@
 * [Home](https://github.com/gquintana/beepbeep/wiki/Elasticsearch)
 * [Design](https://github.com/gquintana/beepbeep/wiki/Design)
-* Storage types
+* Data stores
   * [Elasticsearch](https://github.com/gquintana/beepbeep/wiki/Elasticsearch)
   * [SQL](https://github.com/gquintana/beepbeep/wiki/SQL)
 * Tools
