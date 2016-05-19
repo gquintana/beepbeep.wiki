@@ -11,6 +11,22 @@ With the same tool, these scripts can be ran on:
 * CQL scripts on Cassandra
 * And so on...
 
+## Features
+
+### Done
+
+* Scan scripts on file system and class path using file glob patterns: `folder/**/prefix*.ext`
+* Supported data stores: SQL through JDBC, Elasticsearch through HTTP, REST API
+* Track ran scripts and don't re-execute them
+* Forbid script changes once successfully ran
+* Search and replace `${placeholder}` in scripts to make script environment independent
+
+### To do
+
+* Supported data stores: Cassandra, MongoDB...
+* Use shared lock to avoid simultaneous and concurrent execution
+
+
 ## Usage
 
 ### Command line
