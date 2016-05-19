@@ -1,4 +1,4 @@
-* [Home](https://github.com/gquintana/beepbeep/wiki/Elasticsearch)
+* [Home](https://github.com/gquintana/beepbeep/wiki/Home)
 * [Design](https://github.com/gquintana/beepbeep/wiki/Design)
 * Data stores
   * [Elasticsearch](https://github.com/gquintana/beepbeep/wiki/Elasticsearch)
