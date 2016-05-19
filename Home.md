@@ -1,4 +1,4 @@
-Bip bip is runs scripts on SQL and NoSQL databases and track already ran/new scripts.
+Beep beep runs scripts on SQL and NoSQL databases and track already ran/new scripts.
 
 It can be used to:
 * Create tables/indices/collections and populate them with data
