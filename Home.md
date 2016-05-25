@@ -25,6 +25,14 @@ With the same tool, these scripts can be ran on:
 
 * Supported data stores: Cassandra, MongoDB...
 * Use shared lock to avoid simultaneous and concurrent execution
+* Option to continue running scripts after an error
+* Add options on per script basis: 
+  - script can be skipped in case of error, 
+  - script can be reran in case of change, 
+  - script must be reran each time, 
+  - script must be executed only if tag is present/absent, 
+  - end of line marker for this script is different
+
 
 
 ## Usage
