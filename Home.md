@@ -32,7 +32,7 @@ With the same tool, these scripts can be ran on:
   - script must be reran each time, 
   - script must be executed only if tag is present/absent, 
   - end of line marker for this script is different
-
+* SQL dialects for script store table creation, support main databases
 
 
 ## Usage
