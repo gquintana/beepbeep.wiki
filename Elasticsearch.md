@@ -29,6 +29,11 @@ $ bin/beepbeep.sh  -t elasticsearch -d http://localhost:9200 -s .beepbeep/script
 - `.beepbeep/script`: Index name and type name used to store ran script and not execute them twice
 - `script/*.json`: File glob to select which scripts should be ran. File system is scanned. Scripts are ran in lexical order.
 
+```
+$ bin/beepbeep.sh  -c config/elasticsearch.yml
+```
+- `elasticsearch.yml`: Configuration file containing all the settings (see below)
+
 ## Java API
 
 This API can be used on Java application startup or unit test startup
