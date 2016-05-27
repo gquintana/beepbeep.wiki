@@ -69,3 +69,13 @@ scripts:
 variables:
   replicas: 2
 ```
+
+## Shield
+
+```
+$ export JAVA_OPTS="-Djavax.net.ssl.trustStore=config/truststore.jks -Djavax.net.ssl.trustStorePassword=ts_password"
+$ bin/beepbeep.sh  -t elasticsearch -d https://localhost:9200 -u username -p password -s .beepbeep/script -f 'script/*.json'
+```
+
+* `username` and `password` will be used for HTTP basic authentication.
+* `JAVA_OPTS=-Djavax.net.ssl.trustStore=truststore.jks`: use `JAVA_OPTS` environment variable to add Java settings for SSL. The `truststore.jks` contains the trusted certificate chain used for HTTPS.
