@@ -5,8 +5,10 @@ $ bin/beepbeep.sh  -t elasticsearch -d http://localhost:9200 -s .beepbeep/script
 ```
 ## Installation
 
-Get the `beepbeep-x.y.z-bin.zip`, for exemple in Sonatype OSS Repository
+1. Install Java 8 runtime
+2. Get the `beepbeep-x.y.z-bin.zip`, for exemple in Sonatype OSS Repository
 https://oss.sonatype.org/service/local/repositories/releases/content/com/github/gquintana/beepbeep/beepbeep/0.1.1/beepbeep-0.1.1-bin.zip
+3. Unzip the archive
 
 ## Arguments
 
